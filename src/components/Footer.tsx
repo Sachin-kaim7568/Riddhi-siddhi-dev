@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, Instagram, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
 import { services } from "@/data/services";
 
@@ -103,12 +103,7 @@ const Footer = () => {
                   riddhisiddhidentalhospital@gmail.com
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-sm">
-                <Instagram className="w-4 h-4 text-primary flex-shrink-0" />
-                <a href="https://instagram.com/the_gooddoctor99" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-smooth">
-                  @the_gooddoctor99
-                </a>
-              </li>
+             
               <li className="flex items-center gap-2 text-sm">
                 <Clock className="w-4 h-4 text-primary flex-shrink-0" />
                 <span className="text-muted-foreground">
