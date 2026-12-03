@@ -133,3 +133,47 @@
   .rsp-page .bcta { padding: 34px 20px; }
   .rsp-page .pb { padding-top: 44px; }
 }
+
+/* ---------- article table ---------- */
+.post-table-wrap {
+  margin: 0 0 24px;
+  overflow-x: auto;
+  border: 1px solid #eadfc6;
+  border-radius: 16px;
+  background: #ffffff;
+}
+.post-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.post-table th {
+  background: var(--teal);
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  padding: 14px 16px;
+}
+.post-table td {
+  padding: 14px 16px;
+  border-top: 1px solid #eadfc6;
+  vertical-align: top;
+}
+.post-table tr:nth-child(even) td {
+  background: #fdf7ea;
+}
+.post-table td:first-child {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+@media (max-width: 600px) {
+  .post-table {
+    font-size: 14px;
+  }
+  .post-table th,
+  .post-table td {
+    padding: 10px 12px;
+  }
+}
