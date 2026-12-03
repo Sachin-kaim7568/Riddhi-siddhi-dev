@@ -53,6 +53,31 @@ const PostBody = ({ post }: { post: BlogPostData }) => (
               ))}
             </ul>
           );
+                  case "table":
+          return (
+            <div key={i} className="post-table-wrap">
+              <table className="post-table">
+                <thead>
+                  <tr>
+                    {b.head.map((h, j) => (
+                      <th key={j}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {b.rows.map((row, r) => (
+                    <tr key={r}>
+                      {row.map((cell, c) => (
+                        <td key={c}>
+                          <LinkText text={cell} />
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
         default:
           return null;
       }
