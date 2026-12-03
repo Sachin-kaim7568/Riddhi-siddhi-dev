@@ -581,3 +581,44 @@ All colors MUST be HSL.
     height: auto;
   }
 }
+
+/* ---------- floating WhatsApp / Instagram buttons ---------- */
+.float-social {
+  position: fixed;
+  right: 16px;
+  bottom: 156px;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.float-social-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+.float-social-btn:hover {
+  transform: translateY(-3px);
+}
+.float-social-btn svg {
+  width: 26px;
+  height: 26px;
+}
+.float-whatsapp {
+  background: #25d366;
+}
+.float-instagram {
+  background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+}
+
+@media (min-width: 768px) {
+  .float-social {
+    right: 32px;
+    bottom: 96px;
+  }
+}
