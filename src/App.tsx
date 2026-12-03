@@ -8,6 +8,7 @@ import { lazy, Suspense } from "react";
 
 import Navbar from "./components/Navbar";
 import FloatingAppointmentButton from "./components/FloatingAppointmentButton";
+import FloatingSocial from "./components/FloatingSocial";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 
@@ -36,6 +37,7 @@ const App = () => (
           <div className="flex flex-col min-h-screen">
             <Navbar />
             <FloatingAppointmentButton />
+            <FloatingSocial />
             <main className="flex-1">
               <Suspense
                 fallback={
