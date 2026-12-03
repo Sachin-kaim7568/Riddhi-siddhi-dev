@@ -44,7 +44,7 @@ const BlogPost = () => {
   return (
     <div className="rsp-page">
       <Helmet>
-        <title>{`${post.title}`}</title>
+        <title>{post.metaTitle ?? post.title}</title>
         <meta name="description" content={post.description} />
         <link rel="canonical" href={url} />
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
