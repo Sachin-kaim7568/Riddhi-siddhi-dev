@@ -46,7 +46,7 @@
 .rsp-page .article p { margin-bottom: 20px; }
 .rsp-page .article .lead-p { font-size: 1.1rem; color: var(--ink); }
 .rsp-page .article h2 { font-size: clamp(1.5rem, 3vw, 1.85rem); margin: 44px 0 14px; scroll-margin-top: 110px; }
-.rsp-page .article h3 { font-size: 1.2rem; margin: 28px 0 8px; scroll-margin-top: 110px; }
+.rsp-page .article h3 { font-size: 1.4rem; margin: 28px 0 8px; scroll-margin-top: 110px; }
 .rsp-page .article ul { margin: 0 0 22px; padding-left: 0; list-style: none; display: grid; gap: 10px; }
 .rsp-page .article ul li { position: relative; padding-left: 30px; }
 .rsp-page .article ul li::before { content: ""; position: absolute; left: 4px; top: .7em; width: 10px; height: 10px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 4px var(--teal-soft); }
