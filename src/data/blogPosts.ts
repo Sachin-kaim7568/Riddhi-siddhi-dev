@@ -1,7 +1,7 @@
 import rctImg from "@/assets/Choosing the Best Dental Hospital.png";
 import jaipurImg from "@/assets/Best Dental Hospital in Jaipur 1.png";
 import chitrakootImg from "@/assets/7 Things to Check Before Choosing a Dental Hospital.png";
-import affordableImg from "@/assets/Affordable Dental Care in Jaipur.png";
+import affordableImg from "@/assets/Affordable Dental Care in Jaipur 2027.png";
 
 export const clinic = {
   name: "Riddhi Siddhi Dental Hospital",
@@ -424,7 +424,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "Choosing a dental hospital in Jaipur is an important step towards maintaining healthy teeth and gums. Whether you need a check-up, relief from tooth pain, or smile-related care, look for a dental team that explains treatment options clearly. Location also matters when multiple visits are needed.",
+          "Choosing a [dental hospital in Jaipur](https://riddhisiddhidentalhospital.com/) is an important step towards maintaining healthy teeth and gums. Whether you need a check-up, relief from tooth pain, or smile-related care, look for a dental team that explains treatment options clearly. Location also matters when multiple visits are needed.",
       },
       {
         type: "p",
@@ -462,40 +462,40 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "Professional cleaning, also called scaling, removes plaque and hardened deposits that regular brushing cannot remove. Ask about dental scaling services in Jaipur if you have deposits, gum bleeding, or have been advised to get your teeth cleaned. A dentist can also assess whether the bleeding is a sign of gum disease.",
+          "Professional cleaning, also called scaling, removes plaque and hardened deposits that regular brushing cannot remove. Ask about [dental scaling services in Jaipur](https://riddhisiddhidentalhospital.com/services/scaling-polishing) if you have deposits, gum bleeding, or have been advised to get your teeth cleaned. A dentist can also assess whether the bleeding is a sign of gum disease.",
       },
       {
         type: "p",
         text:
-          "A cavity may need a cavity dental filling or teeth-filling treatment. The material depends on the size and location of decay. Early assessment can prevent further damage.",
+          "A cavity may need a cavity dental filling or [teeth-filling treatment](https://riddhisiddhidentalhospital.com/services/dental-fillings). The material depends on the size and location of decay. Early assessment can prevent further damage.",
       },
       { type: "h3", text: "Root Canal and Crown Treatment" },
       {
         type: "p",
         text:
-          "When decay or injury affects the dental pulp, root canal treatment may be recommended. If researching RCT dental treatment in Jaipur, ask why it is needed, what alternatives exist, and whether the tooth will need a crown.",
+          "When decay or injury affects the dental pulp, root canal treatment may be recommended. If researching [RCT dental treatment in Jaipur](https://riddhisiddhidentalhospital.com/services/root-canal-treatment), ask why it is needed, what alternatives exist, and whether the tooth will need a crown.",
       },
       {
         type: "p",
         text:
-          "A dental crown treatment in Jaipur may protect a weakened or heavily restored tooth. Your dentist should assess the remaining tooth structure and bite first.",
+          "A [dental crown treatment in Jaipur](https://riddhisiddhidentalhospital.com/services/crowns-bridges) may protect a weakened or heavily restored tooth. Your dentist should assess the remaining tooth structure and bite first.",
       },
       { type: "h3", text: "Missing Teeth and Smile Improvement" },
       {
         type: "p",
         text:
-          "Dental implants replace missing teeth by supporting replacement teeth. At a dental implant clinic in Jaipur, discuss your oral health, bone condition, treatment stages, maintenance, and suitability. Not everyone is an implant candidate.",
+          "Dental implants replace missing teeth by supporting replacement teeth. At a [dental implant clinic in Jaipur](https://riddhisiddhidentalhospital.com/services/dental-implants), discuss your oral health, bone condition, treatment stages, maintenance, and suitability. Not everyone is an implant candidate.",
       },
       {
         type: "p",
         text:
-          "For straighter teeth, braces treatment in Jaipur and dental aligner services in Jaipur may be options; suitability depends on the tooth movement needed. Smile designing services in Jaipur may combine cosmetic procedures, while dental whitening treatment lightens natural tooth color. A dentist can explain realistic options.",
+          "For straighter teeth, [braces treatment in Jaipur](https://riddhisiddhidentalhospital.com/services/orthodontic-braces) and [dental aligner services in Jaipur](https://riddhisiddhidentalhospital.com/services/clear-aligners) may be options; suitability depends on the tooth movement needed. [Smile designing services in Jaipur](https://riddhisiddhidentalhospital.com/services/smile-designing) may combine cosmetic procedures, while [dental whitening treatment](https://riddhisiddhidentalhospital.com/services/teeth-whitening) lightens natural tooth color. A dentist can explain realistic options.",
       },
       { type: "h3", text: "Dental Care for Children" },
       {
         type: "p",
         text:
-          "Children need age-appropriate examinations and preventive advice. Parents seeking kids painless dentistry can ask how the team helps children feel comfortable and manages discomfort. No procedure is guaranteed to be completely painless.",
+          "Children need age-appropriate examinations and preventive advice. Parents seeking [kids painless dentistry](https://riddhisiddhidentalhospital.com/services/kids-dentistry) can ask how the team helps children feel comfortable and manages discomfort. No procedure is guaranteed to be completely painless.",
       },
 
       { type: "h2", id: "right-dental-specialist", text: "Why Choosing the Right Dental Specialist Matters" },
@@ -553,7 +553,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "Riddhi Siddhi Dental Hospital is located in Vaishali Nagar. Its listed service areas include preventive care, fillings, root canal treatment, crowns, orthodontic options, implants, and smile-related treatments. The suitable option depends on an examination.",
+          "[Riddhi Siddhi Dental Hospital](https://riddhisiddhidentalhospital.com/) is located in Vaishali Nagar. Its listed service areas include preventive care, fillings, root canal treatment, crowns, orthodontic options, implants, and smile-related treatments. The suitable option depends on an examination.",
       },
       {
         type: "p",
@@ -641,7 +641,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "A toothache never comes at a good time. When it does, most people search for a dental hospital in Chitrakoot and pick the first name they see. That is a risky shortcut.",
+          "A toothache never comes at a good time. When it does, most people search for a [dental hospital in Chitrakoot](https://riddhisiddhidentalhospital.com/) and pick the first name they see. That is a risky shortcut.",
       },
       {
         type: "p",
@@ -722,9 +722,9 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "ul",
         items: [
-          "Root canal treatment in Chitrakoot with modern, single-sitting options where suitable",
+          "[Root canal treatment in Chitrakoot](https://riddhisiddhidentalhospital.com/services/root-canal-treatment) with modern, single-sitting options where suitable",
           "Teeth cleaning in Chitrakoot and deep scaling & polishing",
-          "Teeth whitening in Chitrakoot for stain removal",
+          "[Teeth whitening in Chitrakoot](https://riddhisiddhidentalhospital.com/services/teeth-whitening) for stain removal",
           "Smile designing for shape, size, and alignment",
           "Braces, aligners, implants, and extractions",
           "A trusted kids' dentist near me as an option for children",
@@ -892,7 +892,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "ul",
         items: [
-          "Complete care, including checkups, scaling & polishing, teeth whitening, root canal treatment, and smile designing",
+          "Complete care, including checkups, scaling & polishing, teeth whitening, root canal treatment, and [smile designing](https://riddhisiddhidentalhospital.com/services/smile-designing)",
           "Gentle care for children and adults alike",
           "Clear explanation of every treatment and cost before work begins",
           "Strict sterilization and hygiene practices",
@@ -1047,7 +1047,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "Riddhi Siddhi Dental Hospital is located in Vaishali Nagar, Jaipur, associated with Dr. Pooja Dhanopia (BDS). The hospital provides preventive, restorative, and cosmetic dental treatments for patients with different oral health needs.",
+          "[Riddhi Siddhi Dental Hospital](https://riddhisiddhidentalhospital.com/) is located in Vaishali Nagar, Jaipur, associated with Dr. Pooja Dhanopia (BDS). The hospital provides preventive, restorative, and cosmetic dental treatments for patients with different oral health needs.",
       },
       {
         type: "p",
@@ -1068,9 +1068,9 @@ export const blogPosts: BlogPostData[] = [
           "Teeth Cleaning",
           "Scaling & Polishing",
           "Tooth Extraction",
-          "Crowns and Bridges",
+          "[Crowns and Bridges](https://riddhisiddhidentalhospital.com/services/crowns-bridges)",
           "Dental Fillings",
-          "Kids Dentistry",
+          "[Kids Dentistry](https://riddhisiddhidentalhospital.com/services/kids-dentistry)",
         ],
       },
       {
@@ -1223,7 +1223,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "You may need RCT if you have severe tooth pain or a deep infection. Consult a dentist for root canal treatment in Jaipur.",
+          "You may need RCT if you have severe tooth pain or a deep infection. Consult a dentist for [root canal treatment in Jaipur](https://riddhisiddhidentalhospital.com/services/root-canal-treatment).",
       },
       { type: "h3", text: "2. Dental Implants" },
       {
@@ -1238,7 +1238,7 @@ export const blogPosts: BlogPostData[] = [
       {
         type: "p",
         text:
-          "Smile makeover treatment in Jaipur helps improve your smile. It may include teeth whitening, veneers, crowns, or other cosmetic treatments.",
+          "[Smile makeover treatment in Jaipur](https://riddhisiddhidentalhospital.com/services/smile-designing) helps improve your smile. It may include teeth whitening, veneers, crowns, or other cosmetic treatments.",
       },
       {
         type: "p",
@@ -1251,7 +1251,7 @@ export const blogPosts: BlogPostData[] = [
       },
       {
         type: "p",
-        text: "Ask your dentist if invisible braces treatment in Jaipur is right for you.",
+        text: "Ask your dentist if [invisible braces treatment in Jaipur](https://riddhisiddhidentalhospital.com/services/clear-aligners) is right for you.",
       },
       { type: "h3", text: "5. Preventive Dental Care" },
       {
@@ -1284,7 +1284,7 @@ export const blogPosts: BlogPostData[] = [
           { b: "Scaling & Polishing: ", t: "Removes plaque, tartar, and surface stains." },
           { b: "Kids Dentistry: ", t: "Helps maintain children's oral health." },
           { b: "Clear Aligner Treatment: ", t: "Helps correct misaligned teeth with clear trays." },
-          { b: "Teeth Filling Treatment: ", t: "Repairs teeth affected by cavities." },
+          { b: "[Teeth Filling Treatment](https://riddhisiddhidentalhospital.com/services/dental-fillings): ", t: "Repairs teeth affected by cavities." },
           { b: "Root Canal Treatment: ", t: "Helps treat infection inside a tooth." },
           { b: "Dental Implants: ", t: "Helps replace missing teeth." },
           { b: "Smile Designing: ", t: "Improves the appearance of your smile." },
